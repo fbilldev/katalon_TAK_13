@@ -1,0 +1,146 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>img_Selenium Ruby (1)</name>
+   <tag></tag>
+   <elementGuidId>09efa26c-80fe-4e86-8724-5883592641d5</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>CSS</key>
+         <value>[title=&quot;Selenium\ Ruby&quot;]</value>
+      </entry>
+      <entry>
+         <key>XPATH</key>
+         <value>//*[@title = 'Selenium Ruby']</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorCollection>
+      <entry>
+         <key>SMART_LOCATOR</key>
+         <value>internal:role=link[name=&quot;Selenium Ruby Selenium Ruby ₹500.00&quot;i]</value>
+      </entry>
+   </smartLocatorCollection>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>img</value>
+      <webElementGuid>bc604ce9-e11f-4799-ac1a-14b5e832a7ce</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>loading</name>
+      <type>Main</type>
+      <value>lazy</value>
+      <webElementGuid>32d047c4-fa13-4371-90c1-9e8a5d1af53d</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>width</name>
+      <type>Main</type>
+      <value>300</value>
+      <webElementGuid>e901702b-bbfb-4dc7-aa5d-4fa1e8a6a234</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>height</name>
+      <type>Main</type>
+      <value>300</value>
+      <webElementGuid>fbae23e7-0edb-4ac0-9fb5-0b8a8296b847</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>src</name>
+      <type>Main</type>
+      <value>https://practice.automationtesting.in/wp-content/uploads/2017/01/Selenium-Ruby-300x300.jpg</value>
+      <webElementGuid>c11442d2-d23a-47ef-a006-a4094f66903d</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>attachment-shop_catalog size-shop_catalog wp-post-image</value>
+      <webElementGuid>55b9bf45-3ed5-4cd4-9ae8-4e1e6f07d196</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>alt</name>
+      <type>Main</type>
+      <value>Selenium Ruby</value>
+      <webElementGuid>b40b848c-3091-467c-a60e-7ada50ab60bc</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>decoding</name>
+      <type>Main</type>
+      <value>async</value>
+      <webElementGuid>e7ad75de-98b7-40e6-a60a-a67ce9f5a79b</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>title</name>
+      <type>Main</type>
+      <value>Selenium Ruby</value>
+      <webElementGuid>f4d327a0-6f5c-4946-8174-5e137bcbec51</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>srcset</name>
+      <type>Main</type>
+      <value>https://practice.automationtesting.in/wp-content/uploads/2017/01/Selenium-Ruby-300x300.jpg 300w, https://practice.automationtesting.in/wp-content/uploads/2017/01/Selenium-Ruby-150x150.jpg 150w, https://practice.automationtesting.in/wp-content/uploads/2017/01/Selenium-Ruby-180x180.jpg 180w, https://practice.automationtesting.in/wp-content/uploads/2017/01/Selenium-Ruby-600x600.jpg 600w</value>
+      <webElementGuid>61ed4a73-01dd-46d5-bed7-6494547378a2</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>sizes</name>
+      <type>Main</type>
+      <value>(max-width: 300px) 100vw, 300px</value>
+      <webElementGuid>ce27349c-1a3f-4a71-bac6-7e6f15184608</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>parent</name>
+      <type>Main</type>
+      <value>md5.v1-c0ae7f6a5a19d1f9776688e2dec563d3</value>
+      <webElementGuid>bf426f2b-441a-4661-a5b8-d1da9c0fdbac</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>//*[@title = 'Selenium Ruby']</value>
+      <webElementGuid>1767120b-8857-4854-b4dd-8b21bbf01baf</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:attributes</name>
+      <type>Main</type>
+      <value>//*[@title = 'Selenium Ruby']</value>
+      <webElementGuid>10effa66-45c8-448c-8ba8-2c5a8b4b32e0</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//img[@src = 'https://practice.automationtesting.in/wp-content/uploads/2017/01/Selenium-Ruby-300x300.jpg' and @alt = 'Selenium Ruby' and @title = 'Selenium Ruby']</value>
+      <webElementGuid>d5056d86-8680-4e3c-8176-d5be5a157076</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

@@ -1,0 +1,90 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>span_select2-chosen-1</name>
+   <tag></tag>
+   <elementGuidId>a83e0233-0a86-4629-9b92-e87314bb72d4</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>CSS</key>
+         <value>div.country_select.country_to_state span:nth-child(1)</value>
+      </entry>
+      <entry>
+         <key>XPATH</key>
+         <value>//div[@class and contains(concat(' ', normalize-space(@class), ' '), ' country_select ') and contains(concat(' ', normalize-space(@class), ' '), ' country_to_state ')]//*[(name() = 'span') and (position() = 1)]</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorCollection>
+      <entry>
+         <key>SMART_LOCATOR</key>
+         <value>internal:role=link[name=&quot;India&quot;i]</value>
+      </entry>
+   </smartLocatorCollection>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>span</value>
+      <webElementGuid>53e20282-0719-4b44-a62f-6a0eede2b4e7</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>select2-chosen</value>
+      <webElementGuid>d62f7884-aaa0-4e19-a2cc-efb17da3c946</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>id</name>
+      <type>Main</type>
+      <value>select2-chosen-1</value>
+      <webElementGuid>6261e875-7eab-49ee-8de6-f8fc15ceb644</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>text</name>
+      <type>Main</type>
+      <value>India</value>
+      <webElementGuid>586a7be1-bd5c-4a3c-9943-c0f325727f91</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>parent</name>
+      <type>Main</type>
+      <value>md5.v1-2ad0ae099e4be79f615b568a80ae877a</value>
+      <webElementGuid>f375a583-2b22-491e-b86e-8bad3056d7a4</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>//div[@class and contains(concat(' ', normalize-space(@class), ' '), ' country_select ') and contains(concat(' ', normalize-space(@class), ' '), ' country_to_state ')]//*[(name() = 'span') and (position() = 1)]</value>
+      <webElementGuid>9292b8f5-2b89-42a1-8eb2-d3378319f913</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:attributes</name>
+      <type>Main</type>
+      <value>//div[@class and contains(concat(' ', normalize-space(@class), ' '), ' country_select ') and contains(concat(' ', normalize-space(@class), ' '), ' country_to_state ')]//*[(name() = 'span') and (position() = 1)]</value>
+      <webElementGuid>53313717-5cca-4019-b5d2-43a3ef9a626f</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//span[@id = 'select2-chosen-1' and (text() = 'India' or . = 'India')]</value>
+      <webElementGuid>6aed4c3a-2b2b-4a97-958f-aa93b9e9b637</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

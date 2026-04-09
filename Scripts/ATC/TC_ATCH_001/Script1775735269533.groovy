@@ -27,4 +27,3 @@ WebUI.setText(findTestObject('Page_Selenium Ruby  Automation Practice Site/input
 
 WebUI.click(findTestObject('Page_Selenium Ruby  Automation Practice Site/button_Add to basket'))
 
-WebUI.takeScreenshot()

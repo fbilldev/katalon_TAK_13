@@ -23,3 +23,5 @@ WebUI.click(findTestObject('Page_Automation Practice Site/img_Selenium Ruby'))
 
 WebUI.navigateToUrl('https://practice.automationtesting.in/product/selenium-ruby-error/')
 
+WebUI.takeScreenshot()
+

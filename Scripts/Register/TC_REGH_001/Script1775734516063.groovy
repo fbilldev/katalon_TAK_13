@@ -21,7 +21,7 @@ WebUI.callTestCase(findTestCase('Common/NavigateUrl'), [:], FailureHandling.STOP
 
 WebUI.click(findTestObject('Page_Automation Practice Site/a_My Account'))
 
-WebUI.setText(findTestObject('Page_My Account  Automation Practice Site/input_Email address _'), 'fydf.webdev1@gmail.com')
+WebUI.setText(findTestObject('Page_My Account  Automation Practice Site/input_Email address _'), 'fydf.webdev5@gmail.com')
 
 WebUI.setEncryptedText(findTestObject('Page_My Account  Automation Practice Site/input_Password _'), 'DwTTIjmC6TLhMuZHNFuT/w==')
 

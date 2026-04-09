@@ -21,11 +21,11 @@ WebUI.openBrowser('')
 
 WebUI.navigateToUrl('https://practice.automationtesting.in/')
 
-WebUI.click(findTestObject('Page_Automation Practice Site/a_Add to basket (2)'))
+WebUI.click(findTestObject('Page_Automation Practice Site/a_My Account (1)'))
 
-WebUI.click(findTestObject('Page_Automation Practice Site/span_1 item'))
+WebUI.setText(findTestObject('Page_My Account  Automation Practice Site/input_Username or email address _'), 'fydf.webdev@gmail.com')
 
-WebUI.click(findTestObject('Page_Basket  Automation Practice Site/a_Proceed to Checkout'))
+WebUI.setEncryptedText(findTestObject('Page_My Account  Automation Practice Site/input_Password _ (1)'), 'DwTTIjmC6TLhMuZHNFuT/w==')
 
-WebUI.click(findTestObject('Page_Checkout  Automation Practice Site/input_place_order'))
+WebUI.click(findTestObject('Page_My Account  Automation Practice Site/input_login'))
 

@@ -17,14 +17,15 @@ import com.kms.katalon.core.windows.keyword.WindowsBuiltinKeywords as Windows
 import internal.GlobalVariable as GlobalVariable
 import org.openqa.selenium.Keys as Keys
 
-WebUI.openBrowser('')
+WebUI.callTestCase(findTestCase('Common/NavigateUrl'), [:], FailureHandling.STOP_ON_FAILURE)
 
-WebUI.navigateToUrl('https://practice.automationtesting.in/')
+WebUI.click(findTestObject('Page_Automation Practice Site/a_My Account (1)'))
 
-WebUI.click(findTestObject('Page_Automation Practice Site/img_Selenium Ruby (1)'))
+WebUI.setText(findTestObject('Page_My Account  Automation Practice Site/input_Username or email address _'), 'fydf.webdev2@gmail.com')
 
-WebUI.setText(findTestObject('Page_Selenium Ruby  Automation Practice Site/input_quantity'), '-1')
+WebUI.setEncryptedText(findTestObject('Page_My Account  Automation Practice Site/input_Password _ (1)'), 'DwTTIjmC6TLhMuZHNFuT/w==')
 
-WebUI.click(findTestObject('Page_Selenium Ruby  Automation Practice Site/button_Add to basket'))
+WebUI.click(findTestObject('Page_My Account  Automation Practice Site/input_login'))
 
+WebUI.takeScreenshot()
 

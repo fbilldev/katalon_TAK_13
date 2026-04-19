@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<GlobalVariableEntities>
+   <description></description>
+   <name>Staging</name>
+   <tag></tag>
+   <defaultProfile>false</defaultProfile>
+   <GlobalVariableEntity>
+      <description>Base URL for the practice site</description>
+      <initValue>'http://practice.automationtesting.in/'</initValue>
+      <name>baseUrl</name>
+   </GlobalVariableEntity>
+</GlobalVariableEntities>

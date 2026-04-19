@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>Test case with If-Else logic</description>
+   <name>LogicTest</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>8e874836-7c01-447a-8f6a-4b0e560fbad6</testCaseGuid>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>6831d850-93a4-445a-8b89-a5c9043236e7</variableId>
+   </variableLinks>
+   <variable>
+      <defaultValue>'fydf.webdev2@gmail.com'</defaultValue>
+      <description></description>
+      <id>6831d850-93a4-445a-8b89-a5c9043236e7</id>
+      <masked>false</masked>
+      <name>username</name>
+   </variable>
+</TestCaseEntity>

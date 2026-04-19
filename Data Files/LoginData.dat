@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<DataFileEntity>
+   <description></description>
+   <name>LoginData</name>
+   <tag></tag>
+   <containsHeaders>true</containsHeaders>
+   <csvSeparator></csvSeparator>
+   <dataSourceSetting>Internal Data</dataSourceSetting>
+   <internalData>
+      <columnNames>
+         <columnName>username</columnName>
+         <columnName>password</columnName>
+      </columnNames>
+      <data>
+         <row>
+            <columnValue>user1@example.com</columnValue>
+            <columnValue>P@ssword123</columnValue>
+         </row>
+         <row>
+            <columnValue>user2@example.com</columnValue>
+            <columnValue>P@ssword456</columnValue>
+         </row>
+         <row>
+            <columnValue>user3@example.com</columnValue>
+            <columnValue>P@ssword789</columnValue>
+         </row>
+      </data>
+   </internalData>
+</DataFileEntity>
